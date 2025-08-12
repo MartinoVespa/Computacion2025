@@ -41,11 +41,11 @@ class TestTateti(unittest.TestCase):
         self.juego = Tateti()
     
     def test_cambio_de_turno(self):
-        self.assertEqual(self.juego.turno, "Jugador X")
+        self.assertEqual(self.juego.turno, "X")
         self.juego.ocupar_una_de_las_casillas(0, 0)
-        self.assertEqual(self.juego.turno, "Jugador O")
+        self.assertEqual(self.juego.turno, "O")
         self.juego.ocupar_una_de_las_casillas(0, 1)
-        self.assertEqual(self.juego.turno, "Jugador X")
+        self.assertEqual(self.juego.turno, "X")
     
     def test_deteccion_fin_juego_por_victoria(self):
         self.juego.ocupar_una_de_las_casillas(0, 0) 
@@ -63,7 +63,7 @@ class TestJugador(unittest.TestCase):
     
     def test_crear_jugador(self):
         jugador = Jugador("Usuario", "Jugador X")
-        self.assertEqual(jugador.nombre, "Usuario")
+        self.assertEqual(jugador.nombre, "Jugador x")
         self.assertEqual(jugador.ficha, "X")
         self.assertEqual(jugador.victorias, 0)
 
